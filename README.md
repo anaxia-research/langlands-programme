@@ -2,7 +2,9 @@
 
 This repository contains the Lean 4 formalisation that accompanies the paper
 
-> D. Bhattacharjee, *Proof of Algebraic Functoriality for Classical Groups* (2026).
+> D. Bhattacharjee, *Proof of Algebraic Functoriality for Classical Groups*, alphaXiv (2026),
+> [doi:10.83249/2r9c-rs12](https://doi.org/10.83249/2r9c-rs12).
+> Paper page: [alphaxiv.org/abs/2612.proof-algebraic-functoriality-classical-groups](https://www.alphaxiv.org/abs/2612.proof-algebraic-functoriality-classical-groups)
 
 The paper proves weak Langlands functoriality for L-homomorphisms between quasi-split
 classical groups (products of restrictions of scalars of general linear groups, symplectic
